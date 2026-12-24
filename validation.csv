@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal list/filter and detail retrieval,Three pending seed items and APPLICATION-0001 detail,Three pending items and APPLICATION-0001 detail,PASS,python -m unittest -v test_app.py
+T02,Missing required input,Missing required field validation error,Missing required field,PASS,python -m unittest -v test_app.py
+T03,Constraint violation,Invalid role validation error,Invalid role,PASS,python -m unittest -v test_app.py
